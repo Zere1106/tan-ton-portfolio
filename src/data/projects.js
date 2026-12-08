@@ -278,6 +278,7 @@ export const projects = [
       devlog: null,
       repository: null,
       itch: 'https://ttt1106.itch.io/cozy-aquarium',
+      playStore: 'https://play.google.com/store/apps/details?id=com.cozy.aquarium&hl=vi',
     },
     repositoryNote: 'Private repository · code walkthrough available on request',
   },
