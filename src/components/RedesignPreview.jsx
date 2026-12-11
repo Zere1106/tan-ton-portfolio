@@ -139,8 +139,8 @@ export function RedesignPreview() {
       {/* HERO: Full-bleed art-first like Woodland's Little Farmer */}
       <section id="rd-hero" className="rd-hero">
         <img
-          src="/images/Cozy Aquarium.png"
-          alt="Cozy Aquarium world artwork"
+          src="/images/hero-worlds.jpg"
+          alt="Illustrated world combining Block Shadow, Zen Stack, Cozy Aquarium, and REGNORA"
           className="rd-hero-bg"
         />
         <div className="rd-hero-scrim" aria-hidden="true" />

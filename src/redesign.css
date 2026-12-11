@@ -179,16 +179,17 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 35%;
-  filter: saturate(1.05) brightness(0.76);
-  transform: scale(1.02);
+  object-position: center center;
+  filter: saturate(1.04) brightness(0.92);
+  transform: scale(1.01);
 }
 
 .rd-hero-scrim {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(8, 22, 26, 0.65) 0%, rgba(8, 22, 26, 0.28) 42%, rgba(8, 26, 32, 0.94) 92%, #0a242b 100%);
+    linear-gradient(90deg, rgba(10, 22, 26, 0.72) 0%, rgba(10, 22, 26, 0.42) 48%, rgba(10, 22, 26, 0.14) 100%),
+    linear-gradient(180deg, rgba(8, 22, 26, 0.45) 0%, rgba(8, 22, 26, 0.1) 42%, rgba(8, 26, 32, 0.9) 90%, #0a242b 100%);
 }
 
 .rd-hero-content {
