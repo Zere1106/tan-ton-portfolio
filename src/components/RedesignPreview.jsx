@@ -241,21 +241,11 @@ export function RedesignPreview() {
               onClose={() => setActiveVideo(null)}
             />
           ) : (
-            <div className="rd-aqua-stage">
-              <div className="rd-aqua-main">
-                <img src="/images/Cozy Aquarium.png" alt="Cozy Aquarium Showcase" />
-                <button type="button" className="rd-media-play-btn" onClick={() => toggleVideo('aqua')}>
-                  <PlayIcon /> Watch Gameplay
-                </button>
-              </div>
-              <div className="rd-aqua-side">
-                <div className="rd-aqua-phone">
-                  <img src="/images/Cozy Aquarium (1).jpg" alt="Cozy Aquarium mobile screen 1" />
-                </div>
-                <div className="rd-aqua-phone">
-                  <img src="/images/Cozy Aquarium (3).jpg" alt="Cozy Aquarium mobile screen 2" />
-                </div>
-              </div>
+            <div className="rd-aqua-main">
+              <img src="/images/Cozy Aquarium.png" alt="Cozy Aquarium Showcase" />
+              <button type="button" className="rd-media-play-btn" onClick={() => toggleVideo('aqua')}>
+                <PlayIcon /> Watch Gameplay
+              </button>
             </div>
           )}
 
